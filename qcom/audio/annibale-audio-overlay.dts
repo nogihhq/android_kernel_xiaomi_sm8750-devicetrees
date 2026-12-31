@@ -310,6 +310,7 @@
 &spf_core_platform {
 
 	sun_snd: sound {
+		compatible = "qcom,sun-asoc-snd";
 		qcom,cdc-dmic-enable-gpios = <&cdc_dmic_enable_gpios>;
 		qcom,sec-mi2s-gpios = <&cdc_sec_tdm_gpios>;
 		qcom,uart-audio-sw-gpio = <&sbu_uart_en>;
